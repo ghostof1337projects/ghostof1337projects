@@ -1,13 +1,12 @@
 <h1 align="center">Hi 👋, I'm Ghost of 1337</h1>
-<h3 align="center">A passionate frontend developer from Germany</h3>
+<h3 align="center">A passionate developer from Germany</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ghostof1337projects&label=Profile%20views&color=0e75b6&style=flat" alt="ghostof1337projects" /> </p>
 
-- 🔭 I’m currently working on **NeuroSense**
+- 🔭 I’m currently working on (**NeuroSense**)[https://neurosense.store/]
 
 - 👨‍💻 All of my projects are available at [https://github.com/ghostof1337projects](https://github.com/ghostof1337projects)
 
-- 💬 Ask me about **Python tools**
 
 - 📫 How to reach me **ghostof1337x@gmail.com**
 
